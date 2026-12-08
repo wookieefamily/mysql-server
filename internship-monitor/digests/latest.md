@@ -1,4 +1,4 @@
-# Internship monitor digest — 2026-12-01
+# Internship monitor digest — 2026-12-08
 
 Checked **0** companies, scanned **0** live postings, found **0** new matching internship(s).
 
